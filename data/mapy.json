@@ -1,0 +1,334 @@
+{
+ "mapy": [
+  {
+   "id": "tk25-1911",
+   "plik": "data/foto/mapa-1911-elbing-kumiela.jpg",
+   "w": 3060,
+   "h": 1925,
+   "rok": "1911",
+   "tytul_pl": "Arkusz 1882 (544) Elbing, 1:25 000, 1911",
+   "tytul_de": "Messtischblatt 1882 (544) Elbing, 1:25 000, 1911",
+   "opis_pl": "Pruskie zdjęcie topograficzne z 1909 r., wydane w 1911. Wycinek od Dąbrowy (Damerau) do śródmieścia Elbląga. Kumiela płynie z prawego górnego rogu przez lasy Vogelsangu do miasta. Numery prowadzą z biegiem wody: od Dąbrowy do miasta.",
+   "opis_de": "Preußische Landesaufnahme von 1909, herausgegeben 1911. Ausschnitt von Damerau bis zur Elbinger Innenstadt. Die Hommel kommt aus der rechten oberen Ecke und fließt durch den Vogelsang in die Stadt. Die Nummern folgen dem Wasser: von Damerau bis in die Stadt.",
+   "zrodlo_pl": "Königl. Preuß. Landesaufnahme 1909, wyd. 1911. Skan: Biblioteka Narodowa, sygn. ZZK S-3 411 A, za mapywig.org. Domena publiczna.",
+   "zrodlo_de": "Königl. Preuß. Landesaufnahme 1909, hrsg. 1911. Scan: Polnische Nationalbibliothek, Sign. ZZK S-3 411 A, über mapywig.org. Gemeinfrei.",
+   "punkty": [
+    {
+     "x": 2610,
+     "y": 215,
+     "pl": {
+      "t": "Damerau – Dąbrowa",
+      "d": "Wieś na Wysoczyźnie, w okolicy której biorą początek wody Kumieli. Na mapie leży ponad 120 m wyżej niż śródmieście."
+     },
+     "de": {
+      "t": "Damerau – Dąbrowa",
+      "d": "Dorf auf der Höhe, in dessen Umgebung die Hommel ihren Anfang nimmt. Auf der Karte liegt es über 120 m höher als die Innenstadt."
+     }
+    },
+    {
+     "x": 2410,
+     "y": 92,
+     "pl": {
+      "t": "Damerauer-M. (Thal-M.) – Młyn w Dolinie",
+      "d": "Thalmühle w Lesie Rakowskim: kuźnia żelaza, potem papiernia, pod koniec XIX w. cel wycieczek. Budynek stoi do dziś jako leśniczówka Dąbrowa."
+     },
+     "de": {
+      "t": "Damerauer-M. (Thal-M.) – Thalmühle",
+      "d": "Die Thalmühle im Wald bei Rakowo: Eisenhammer, dann Papiermühle, Ende des 19. Jh. ein Ausflugsziel. Das Gebäude steht noch heute als Försterei Dąbrowa."
+     }
+    },
+    {
+     "x": 2035,
+     "y": 310,
+     "pl": {
+      "t": "Kupferhammer – Kuźnia Miedzi",
+      "d": "Zakład zniszczony przez falę po pęknięciu grobli Goplanicy w 1818 r. i odbudowany jako młyn. Do 1945 r. prowadziła go rodzina Mattke."
+     },
+     "de": {
+      "t": "Kupferhammer",
+      "d": "1818 von der Flutwelle nach dem Dammbruch am Goplanica-See zerstört und als Mühle wiederaufgebaut. Bis 1945 von Familie Mattke betrieben."
+     }
+    },
+    {
+     "x": 1975,
+     "y": 505,
+     "pl": {
+      "t": "Hommelbrück",
+      "d": "„Most na Kumieli” – przeprawa drogi z Elbląga do Dąbrowy przez głęboko wciętą dolinę rzeki."
+     },
+     "de": {
+      "t": "Hommelbrück",
+      "d": "Die Brücke der Straße von Elbing nach Damerau über das tief eingeschnittene Hommeltal."
+     }
+    },
+    {
+     "x": 1958,
+     "y": 575,
+     "pl": {
+      "t": "Öl. M. – młyn olejowy",
+      "d": "Młyn olejowy tuż pod mostem na Hommelbrück, nad meandrem rzeki, przy drodze do Królewca. W źródłach z XIX w. występuje jako Dehlmühle, a u Kerstana (1925) jako młyn rodziny Benkenstein (1747, 1770)."
+     },
+     "de": {
+      "t": "Öl. M. – Ölmühle",
+      "d": "Die Ölmühle unterhalb der Hommelbrück, an einer Flussschleife an der Königsberger Straße. In Quellen des 19. Jh. als Dehlmühle, bei Kerstan (1925) als Mühle der Familie Benkenstein (1747, 1770)."
+     }
+    },
+    {
+     "x": 1770,
+     "y": 725,
+     "pl": {
+      "t": "Wesseln-M. – młyn przy majątku Groß Wesseln",
+      "d": "Młyn nazwany od pobliskiego majątku Gr. Wesseln. Do 1839 r. młyn należał do tego majątku; to najpewniej dzisiejszy młyn Zakrzewski."
+     },
+     "de": {
+      "t": "Wesseln-M.",
+      "d": "Benannt nach dem nahen Gut Gr. Wesseln, zu dem sie bis 1839 gehörte – höchstwahrscheinlich die heutige Zakrzewski-Mühle."
+     }
+    },
+    {
+     "x": 2036,
+     "y": 970,
+     "pl": {
+      "t": "Vogelsang – Bażantarnia",
+      "d": "Las poprzecinany jarami, gęsto narysowanymi poziomicami. Siatka ścieżek i nazwy punktów widokowych pokazują, że już wtedy był to ulubiony cel spacerów elblążan."
+     },
+     "de": {
+      "t": "Vogelsang",
+      "d": "Ein von Schluchten durchzogener Wald – die Höhenlinien liegen dicht beieinander. Das Wegenetz und die Namen der Aussichtspunkte zeigen, dass er schon damals das Lieblingsziel der Elbinger war."
+     }
+    },
+    {
+     "x": 1800,
+     "y": 1145,
+     "pl": {
+      "t": "„Wilde Hommel”",
+      "d": "Napis przy krętym, naturalnym korycie rzeki poniżej Vogelsangu. Stąd wzięło się późniejsze polskie przezwisko „Dzikuska”."
+     },
+     "de": {
+      "t": "„Wilde Hommel“",
+      "d": "Die Beschriftung am gewundenen, natürlichen Bett unterhalb des Vogelsangs – Ursprung des späteren polnischen Spitznamens „Dzikuska“."
+     }
+    },
+    {
+     "x": 1240,
+     "y": 1030,
+     "pl": {
+      "t": "Strauch-M. – Strauchmühle",
+      "d": "Młyn przy dzisiejszej ul. Kościuszki, obecnie Hotel Młyn. Tuż obok mapa opisuje rzekę po prostu jako „Hommel”. W tej okolicy od średniowiecza oddzielał się kanał do miasta."
+     },
+     "de": {
+      "t": "Strauch-M. – Strauchmühle",
+      "d": "Die Mühle an der heutigen ul. Kościuszki, jetzt Hotel Młyn. Gleich daneben heißt der Fluss auf der Karte schlicht „Hommel“. Hier zweigte seit dem Mittelalter der Kanal zur Stadt ab."
+     }
+    },
+    {
+     "x": 972,
+     "y": 1312,
+     "pl": {
+      "t": "Scheeder-M. i Nothsack-M.",
+      "d": "Dwa młyny przy drodze Äußerer Mühlendamm (w 1910 r. nr 48 – Scheeder, nr 47 – Nothsack), dziś w rejonie ul. Traugutta i Kopernika. Stoją do dziś, choć kanał, który je zasilał, dawno zasypano."
+     },
+     "de": {
+      "t": "Scheeder-M. und Nothsack-M.",
+      "d": "Zwei Mühlen am Äußeren Mühlendamm (1910 Nr. 48 – Scheeder, Nr. 47 – Nothsack), heute im Bereich der ul. Traugutta und Kopernika. Sie stehen noch, obwohl der Kanal, der sie speiste, längst zugeschüttet ist."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kdr100-1941",
+   "plik": "data/foto/mapa-1941-landkreis-elbing.jpg",
+   "w": 2800,
+   "h": 2930,
+   "rok": "1941",
+   "tytul_pl": "Stadt- u. Landkreis Elbing, 1:100 000, 1941",
+   "tytul_de": "Stadt- u. Landkreis Elbing, 1:100 000, 1941",
+   "opis_pl": "Mapa powiatu miejskiego i ziemskiego Elbląg z 1941 r. Mniej szczegółów niż na mapie z 1911 r., za to widać całą okolicę: Kumielę i jej siostry z Wysoczyzny, Zalew, Żuławy i Drużno. Zielone pasy to granice powiatów, cienkie linie – arkusze map 1:25 000. Numery prowadzą od ujścia Kumieli w górę rzeki, potem do sióstr na północy i na południu.",
+   "opis_de": "Karte des Stadt- und Landkreises Elbing von 1941. Weniger Einzelheiten als 1911, dafür die ganze Umgebung: die Hommel und ihre Schwestern von der Höhe, Haff, Werder und Drausensee. Die grünen Streifen sind Kreisgrenzen, die dünnen Linien Messtischblätter. Die Nummern führen von der Mündung der Hommel flussaufwärts, dann zu den Schwestern im Norden und Süden.",
+   "zrodlo_pl": "Reichsamt für Landesaufnahme, Berlin 1941 (zestawienie z Karte des Deutschen Reiches 1:100 000). Skan: Biblioteka Elbląska im. C. Norwida, Elbląska Biblioteka Cyfrowa, sygn. KM 45. Domena publiczna. Wycinek.",
+   "zrodlo_de": "Reichsamt für Landesaufnahme, Berlin 1941 (Zusammendruck aus der Karte des Deutschen Reiches 1:100 000). Scan: Biblioteka Elbląska, Elbląska Biblioteka Cyfrowa, Sign. KM 45. Gemeinfrei. Ausschnitt.",
+   "punkty": [
+    {
+     "x": 1037,
+     "y": 2164,
+     "pl": {
+      "t": "Elbing – ujście Kumieli",
+      "d": "Kumiela kończy bieg w rzece Elbląg na południe od Starego Miasta, przy moście kolejowym na Zatorzu. W tej skali widać tylko, jak blisko centrum to się dzieje."
+     },
+     "de": {
+      "t": "Elbing – Mündung der Hommel",
+      "d": "Die Hommel endet südlich der Altstadt, an der Eisenbahnbrücke, im Elbingfluss. In diesem Maßstab sieht man nur, wie nah am Zentrum das geschieht."
+     }
+    },
+    {
+     "x": 1388,
+     "y": 1925,
+     "pl": {
+      "t": "Vogelsang – Bażantarnia",
+      "d": "Tu do Kumieli wpada Kumielka (Srebrny Potok). Las leżał wtedy na samej granicy miasta – zielony pas to granica Stadtkreis Elbing."
+     },
+     "de": {
+      "t": "Vogelsang",
+      "d": "Hier mündet die Kumielka (Srebrny Potok) in die Hommel. Der Wald lag damals direkt an der Stadtgrenze – der grüne Streifen ist die Grenze des Stadtkreises Elbing."
+     }
+    },
+    {
+     "x": 1552,
+     "y": 1761,
+     "pl": {
+      "t": "Damerau – Dąbrowa",
+      "d": "Wieś nad górną Kumielą, za nią leśne młyny i Kuźnia Miedzi. Na tej mapie to już poza miastem."
+     },
+     "de": {
+      "t": "Damerau",
+      "d": "Dorf an der oberen Hommel, dahinter die Waldmühlen und der Kupferhammer. Auf dieser Karte schon außerhalb der Stadt."
+     }
+    },
+    {
+     "x": 1657,
+     "y": 1493,
+     "pl": {
+      "t": "Behrendshagen – Jagodnik",
+      "d": "Na mapach z 1911 r. nazwa „Hommel” sięga aż tutaj: górne cieki pod wsią to już Kumiela."
+     },
+     "de": {
+      "t": "Behrendshagen",
+      "d": "Auf den Karten von 1911 reicht der Name „Hommel“ bis hierher: Die oberen Bäche unterhalb des Dorfes gehören schon zur Hommel."
+     }
+    },
+    {
+     "x": 1836,
+     "y": 1522,
+     "pl": {
+      "t": "Königshagen – Piastowo i Góra Srebrna",
+      "d": "Nad wsią wzniesienie, które mapa z 1911 r. nazywa Haferberg (Owsiana Góra). Dziś nieoficjalnie Góra Srebrna, najwyższy punkt Wysoczyzny. Spod niej do Kumieli spływa „Dopływ spod Góry Srebrnej”."
+     },
+     "de": {
+      "t": "Königshagen – Piastowo",
+      "d": "Über dem Dorf ein Hügel, den die Karte von 1911 Haferberg nennt – heute inoffiziell Góra Srebrna, der höchste Punkt der Elbinger Höhe. Von hier fließt ein kleiner Bach zur Hommel."
+     }
+    },
+    {
+     "x": 1985,
+     "y": 1515,
+     "pl": {
+      "t": "Trunz – Milejewo i Butterberg",
+      "d": "Obok wsi napis Butter-B. (197 m), czyli Maślana Góra. W 1958 r. urzędowo przemianowana na Milejewską Górę."
+     },
+     "de": {
+      "t": "Trunz und der Butterberg",
+      "d": "Neben dem Dorf die Beschriftung Butter-B. (197 m). 1958 amtlich in Milejewska Góra umbenannt."
+     }
+    },
+    {
+     "x": 1045,
+     "y": 1791,
+     "pl": {
+      "t": "Lärchwalde – ujście Babicy",
+      "d": "Na północ od miasta do rzeki Elbląg wpada Babica, urzędowo Zimniczka – siostra Kumieli z Wysoczyzny."
+     },
+     "de": {
+      "t": "Lärchwalde – Mündung der Babica",
+      "d": "Nördlich der Stadt mündet die Babica (amtlich Zimniczka) in den Elbingfluss – eine Schwester der Hommel von der Höhe."
+     }
+    },
+    {
+     "x": 955,
+     "y": 1552,
+     "pl": {
+      "t": "Groß Röbern – Rubno i Dąbrówka",
+      "d": "W tej okolicy Dąbrówka kończy bieg w Zalewie. Na jej dnie GIOŚ znalazł w 2025 r. mnóstwo kiełży – zob. porównanie z Kumielą."
+     },
+     "de": {
+      "t": "Groß Röbern – Rubno und Dąbrówka",
+      "d": "Hier endet die Dąbrówka im Haff. Der GIOŚ fand 2025 an ihrem Grund massenhaft Bachflohkrebse – siehe Vergleich mit der Hommel."
+     }
+    },
+    {
+     "x": 896,
+     "y": 1343,
+     "pl": {
+      "t": "Terranova – Nowakowo i Dunówka",
+      "d": "Poniżej mostu w Nowakowie do rzeki Elbląg wpada Dunówka. Niedaleko dalej rzeka uchodzi do Zalewu Wiślanego."
+     },
+     "de": {
+      "t": "Terranova – Nowakowo",
+      "d": "Unterhalb der Brücke von Nowakowo mündet die Dunówka in den Elbingfluss; kurz danach erreicht er das Frische Haff."
+     }
+    },
+    {
+     "x": 1194,
+     "y": 1097,
+     "pl": {
+      "t": "Groß Steinort – Kamionek Wielki",
+      "d": "Tu GIOŚ bada Kamienicę, jeden z leśnych potoków spływających prosto do Zalewu."
+     },
+     "de": {
+      "t": "Groß Steinort – Kamionek Wielki",
+      "d": "Hier untersucht der GIOŚ die Kamienica, einen der Waldbäche, die direkt ins Haff fließen."
+     }
+    },
+    {
+     "x": 1657,
+     "y": 634,
+     "pl": {
+      "t": "Cadinen – Kadyny",
+      "d": "Okolica ujścia Grabianki i Olszanki: krótkich, bystrych potoków o kamienistym dnie."
+     },
+     "de": {
+      "t": "Cadinen",
+      "d": "Die Gegend der Mündungen von Grabianka und Olszanka – kurze, schnelle Bäche mit steinigem Grund."
+     }
+    },
+    {
+     "x": 1888,
+     "y": 425,
+     "pl": {
+      "t": "Tolkemit – Tolkmicko",
+      "d": "Przy porcie rybackim do Zalewu wpada Stradanka, płynąca głębokim jarem chronionym jako rezerwat."
+     },
+     "de": {
+      "t": "Tolkemit",
+      "d": "Am Fischereihafen mündet die Stradanka ins Haff – sie fließt durch eine tiefe, als Naturschutzgebiet geschützte Schlucht."
+     }
+    },
+    {
+     "x": 716,
+     "y": 1806,
+     "pl": {
+      "t": "Kraffohlsdorf – Kanał Jagielloński",
+      "d": "Na zachód od miasta biegnie kanał łączący rzekę Elbląg z Nogatem, jeden z najstarszych w Polsce."
+     },
+     "de": {
+      "t": "Kraffohlsdorf – Kraffohlkanal",
+      "d": "Westlich der Stadt verläuft der Kanal zwischen Elbingfluss und Nogat, einer der ältesten Polens."
+     }
+    },
+    {
+     "x": 1552,
+     "y": 2328,
+     "pl": {
+      "t": "Grunau Höhe – Gronowo Górne",
+      "d": "Punkt pomiarowy GIOŚ na Burzance. Potok płynie stąd na Żuławy i do jeziora Drużno."
+     },
+     "de": {
+      "t": "Grunau Höhe – Gronowo Górne",
+      "d": "Messstelle des GIOŚ an der Burzanka. Der Bach fließt von hier ins Werder und in den Drausensee."
+     }
+    },
+    {
+     "x": 1493,
+     "y": 2642,
+     "pl": {
+      "t": "Drausensee – jezioro Drużno",
+      "d": "Tu kończy bieg Burzanka. Z jeziora wypływa rzeka Elbląg, a zasila je przede wszystkim Dzierzgoń."
+     },
+     "de": {
+      "t": "Drausensee",
+      "d": "Hier endet die Burzanka. Aus dem See fließt der Elbingfluss; gespeist wird er vor allem von der Sorge."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "2026-11-28-jaz-koscuszki-wrzesien",
+  "typ": "zdjecie",
+  "opublikowano": "2026-11-28",
+  "zdjecie": "data/foto/jaz-koscuszki-2019-09-22.jpg",
+  "pl": {
+   "tytul": "Jaz przy Kościuszki w spokojny wrześniowy dzień",
+   "tekst": "Jaz na Kumieli przy ul. Kościuszki, tuż obok dawnego Krzaczastego Młyna (Strauchmühle, dziś Hotel Młyn), we wrześniu 2019 r. Woda niska i spokojna, pod przelewem widać kamienie i mielizny. Przy wezbraniu – takim jak w zeszłym tygodniu – po wszystkich stopniach przelewu toczy się tu brunatna, spieniona woda."
+  },
+  "de": {
+   "tytul": "Das Wehr an der ul. Kościuszki an einem ruhigen Septembertag",
+   "tekst": "Das Wehr an der Hommel in der ul. Kościuszki, gleich neben der alten Strauchmühle (heute Hotel Młyn), im September 2019. Das Wasser steht niedrig und ruhig, unter dem Überfall liegen Steine und Sandbänke frei. Bei Hochwasser – wie in der vergangenen Woche – rauscht hier braunes, schäumendes Wasser über alle Stufen."
+  },
+  "zrodla": [
+   {
+    "nazwa": "Fundusz Filmowy Warmii i Mazur – XIX-wieczny młyn nad Kumielą (Hotel Młyn)",
+    "url": "https://funduszfilmowy.warmia.mazury.pl/en/lokacje-filmowe/19th-century-mill-by-the-kumiela-river-now-hotel-mlyn-elblag/"
+   }
+  ],
+  "podpis": {
+   "pl": "fot. archiwum strony",
+   "de": "Foto: Archiv der Seite"
+  }
+ }
+]
