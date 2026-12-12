@@ -239,6 +239,10 @@ def update_numbers(d, now):
     for iid, sid in IMGW_MAP.items():
         st = stations[sid]
         api = fetch_json(API + 'hydro/id/' + iid)
+        if isinstance(api, list):  # API IMGW zwraca listę z jednym obiektem
+            api = api[0] if api else None
+        if not isinstance(api, dict):
+            api = None
         rec = ((imgw_gh or {}).get('hydro') or {}).get(iid)
         if rec and rec.get('czas') and num(rec.get('stan_cm')) is not None:
             cz = rec['czas']
