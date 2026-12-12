@@ -1555,6 +1555,7 @@ if(mv){
 
 
 /* ---------- ostrzeżenia IMGW ---------- */
+const WARN_DE={'Intensywne opady śniegu':'Intensiver Schneefall','Silny wiatr':'Starker Wind','Gwałtowne wzrosty stanów wody':'Plötzlicher Wasserstandsanstieg','Silny mróz':'Strenger Frost','Burze':'Gewitter','Upał':'Hitze','Silne opady deszczu':'Starkregen','Gołoledź':'Glatteis','Mgła':'Nebel','Zawieje i zamiecie śnieżne':'Schneeverwehungen','Opady marznące':'Gefrierender Niederschlag'};
 function renderAlerts(){
   const box=document.getElementById('walerts');if(!box||!WATER)return;
   const now=Date.now();
@@ -1567,7 +1568,15 @@ function renderAlerts(){
   box.innerHTML=list.map(a=>{
     const s=+a.stopien||1;const kind=a.rodzaj==='hydro'?(de?'Hydrologische Warnung':'Ostrzeżenie hydrologiczne'):(de?'Wetterwarnung':'Ostrzeżenie meteorologiczne');
     const when=[a.od?fmtTime(a.od):'',a.do?fmtTime(a.do):''].filter(Boolean).join(' – ');
-    return `<div class="walert ${s>=2?'s2':''}"><div class="ic">⚠ ${s}°</div><div><b>${esc(a.nazwa||kind)}</b><div class="when">${kind} · IMGW · ${esc(when)}</div>${a.tresc?`<p>${esc(a.tresc)}</p>`:''}</div></div>`;
+    const nm=de?(a.nazwa_de||WARN_DE[a.nazwa]||a.nazwa||kind):(a.nazwa||kind);
+    const nmPl=de&&!(a.nazwa_de||WARN_DE[a.nazwa])&&a.nazwa;
+    let tx='';
+    if(a.tresc){
+      if(!de)tx=`<p>${esc(a.tresc)}</p>`;
+      else if(a.tresc_de)tx=`<p>${esc(a.tresc_de)}</p>`;
+      else tx=`<p lang="pl"><i>Originaltext des IMGW (polnisch):</i> ${esc(a.tresc)}</p>`;
+    }
+    return `<div class="walert ${s>=2?'s2':''}"><div class="ic">⚠ ${s}°</div><div><b${nmPl?' lang="pl"':''}>${esc(nm)}</b><div class="when">${kind} · IMGW · ${esc(when)}</div>${tx}</div></div>`;
   }).join('');
 }
 
