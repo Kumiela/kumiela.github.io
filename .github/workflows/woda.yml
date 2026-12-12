@@ -1,0 +1,37 @@
+name: Odświeżanie stanu wody
+
+on:
+  schedule:
+    # 4 razy na dobę, ok. 0:07, 6:07, 12:07 i 18:07 czasu polskiego zimą (UTC: 23, 5, 11, 17)
+    - cron: '7 23,5,11,17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: woda
+  cancel-in-progress: false
+
+jobs:
+  odswiez:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Odśwież data/woda.json
+        run: python automat/odswiez_wode.py
+      - name: Zapisz zmiany
+        run: |
+          git config user.name "woda-bot"
+          git config user.email "woda-bot@users.noreply.github.com"
+          git add data/woda.json archiwum
+          if git diff --cached --quiet; then
+            echo "Brak zmian."
+          else
+            git commit -m "Odświeżenie danych o wodzie"
+            git pull --rebase
+            git push
+          fi
