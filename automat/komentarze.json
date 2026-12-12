@@ -1,0 +1,93 @@
+{
+ "opis": "Komentarze do widżetu stanu wody, zatwierdzone przez redakcję 25.11.2026. Zadanie odczytu wybiera PIERWSZY pasujący wpis z listy (kolejność = priorytet), podstawia liczby w {…} i zapisuje w woda.json jako \"komentarz\". Nie wolno zmieniać treści ani dopisywać własnych zdań. Gdy nic nie pasuje – komentarz = null.",
+ "stacje": {
+  "elblag": "imgw-154190060",
+  "zalew": [
+   "imgw-154190050",
+   "imgw-154190090"
+  ],
+  "mary": "hw-marymoncka",
+  "gorn": "hw-gornoslaska",
+  "jasz": "hw-jaszczurczego",
+  "goplanica": "hw-goplanica",
+  "babica": "hw-babica"
+ },
+ "link_imgw": "https://meteo.imgw.pl/dyn/?osmet=true",
+ "lista": [
+  {
+   "id": "A1",
+   "warunek": "elblag >= 610 cm ALBO dowolna stacja zalew >= 630 cm",
+   "link": true,
+   "pl": "Rzeka Elbląg ma {elblag} cm, czyli przekroczony stan alarmowy. Aktualne ostrzeżenia i komunikaty: IMGW i Urząd Miejski.",
+   "de": "Der Elbląg-Fluss steht bei {elblag} cm – über dem Alarmpegel. Aktuelle Warnungen: IMGW und Stadtverwaltung."
+  },
+  {
+   "id": "A2",
+   "warunek": "elblag >= 590 cm ALBO dowolna stacja zalew >= 590 cm ALBO w woda.json obowiązuje ostrzeżenie o rodzaju \"hydro\"",
+   "link": true,
+   "pl": "Rzeka Elbląg ma {elblag} cm. IMGW ostrzega przed wezbraniem z przekroczeniem stanów ostrzegawczych. Przy takim poziomie woda podchodzi pod bulwary i najniżej położone ulice nad rzeką.",
+   "de": "Der Elbląg-Fluss steht bei {elblag} cm; das IMGW warnt vor Hochwasser über dem Warnpegel. Bei diesem Stand reicht das Wasser bis an die Uferpromenaden und die tiefsten Straßen am Fluss.",
+   "uwaga": "Jeśli nie ma aktywnego ostrzeżenia hydro (warunek spełniony tylko liczbą), pomiń zdanie 'IMGW ostrzega…' / 'das IMGW warnt…' i zacznij od 'Rzeka Elbląg ma {elblag} cm, powyżej stanu ostrzegawczego.' / 'Der Elbląg-Fluss steht bei {elblag} cm, über dem Warnpegel.'"
+  },
+  {
+   "id": "B1",
+   "warunek": "gorn >= 95 ALBO jasz >= 45 ALBO mary >= 175",
+   "pl": "Kumiela płynie pełnym korytem. W parku Dolinka woda sięga górnej krawędzi koryta i podchodzi prawie pod mostki, a wodowskaz przy szpitalu na Związku Jaszczurczego pokazuje {jasz} cm – przy zwykłym stanie, ok. 10 cm, woda sięga tam po kostki. Na kaskadach w Dolince widać wtedy, skąd się wzięło przezwisko „Dzikuska”.",
+   "de": "Die Hommel führt bordvoll Wasser. Im Dolinka-Park reicht sie bis an die Oberkante des Bettes und fast bis unter die Stege; der Pegel am Krankenhaus in der ul. Związku Jaszczurczego zeigt {jasz} cm – bei normalem Stand, etwa 10 cm, ist das Wasser dort knöcheltief. An den Kaskaden der Dolinka sieht man dann, woher der Spitzname „Dzikuska“ – die Wilde – kommt."
+  },
+  {
+   "id": "B2",
+   "warunek": "mary wzrosła o >= 40 cm względem odczytu sprzed ok. 12 h ALBO o >= 25 cm względem odczytu sprzed ok. 6 h (z historii)",
+   "pl": "Kumiela przy Marymonckiej wzrosła o {zmiana} cm w {godz} godz. Tak zachowuje się rzeka spadająca z Wysoczyzny: po ulewie woda dociera do miasta w kilka godzin i zwykle równie szybko opada.",
+   "de": "Die Hommel an der ul. Marymoncka ist in {godz} Stunden um {zmiana} cm gestiegen. So verhält sich ein Fluss, der von der Elbinger Höhe herabkommt: Nach Starkregen ist das Wasser in wenigen Stunden in der Stadt – und meist ebenso schnell wieder fort."
+  },
+  {
+   "id": "B4",
+   "warunek": "w historii z ostatnich 48 h gorn >= 95 (albo jasz >= 45), teraz gorn co najmniej 20 cm poniżej tego szczytu i niższy niż w poprzednim odczycie",
+   "pl": "Kumiela opada: przy Górnośląskiej z {peak} do {gorn} cm. Po takim wezbraniu w korycie zostają nowe łachy, podmyte brzegi i zwalone gałęzie. Rzeka co roku trochę się przestawia.",
+   "de": "Die Hommel fällt: an der ul. Górnośląska von {peak} auf {gorn} cm. Nach so einem Hochwasser bleiben neue Kiesbänke, unterspülte Ufer und abgerissene Äste zurück. Der Fluss ordnet sich jedes Jahr ein wenig neu."
+  },
+  {
+   "id": "B3",
+   "warunek": "gorn 75–94 ALBO jasz 30–44",
+   "pl": "Kumiela jest wyraźnie wyższa niż zwykle: wodowskaz przy szpitalu pokazuje {jasz} cm, a przy zwykłym stanie, ok. 10 cm, woda sięga tam po kostki. Nurt jest szybki i mętny, ale woda mieści się w korycie.",
+   "de": "Die Hommel ist deutlich höher als sonst: Der Pegel am Krankenhaus zeigt {jasz} cm – bei normalem Stand, etwa 10 cm, ist das Wasser dort knöcheltief. Die Strömung ist schnell und trüb, das Wasser bleibt aber im Bett."
+  },
+  {
+   "id": "C1",
+   "warunek": "elblag >= 560 i wyższy niż w poprzednim odczycie, pogoda.wiatr_kier w 315–360 lub 0–45, pogoda.wiatr_ms >= 6, a mary zmieniła się w ciągu ok. 12 h o mniej niż 10 cm",
+   "pl": "Rzeka Elbląg stoi wysoko, a Kumiela spokojnie. To cofka: wiatr z północy wpycha wodę z Zalewu Wiślanego w rzekę. Ta woda nie płynie z gór, tylko od morza.",
+   "de": "Der Elbląg-Fluss steht hoch, die Hommel bleibt ruhig. Das ist Rückstau: Nordwind drückt Wasser aus dem Frischen Haff in den Fluss. Dieses Wasser kommt nicht von den Höhen, sondern vom Meer."
+  },
+  {
+   "id": "C2",
+   "warunek": "pogoda.wiatr_kier 135–225, pogoda.wiatr_ms >= 8, elblag i imgw-154190050 spadły o >= 20 cm w ok. 12 h",
+   "pl": "Silny wiatr z południa wypycha wodę z Zalewu w stronę Bałtyku. Rzeka Elbląg i Zalew opadają, a przy brzegach odsłaniają się płycizny.",
+   "de": "Starker Südwind schiebt das Haffwasser Richtung Ostsee. Elbląg-Fluss und Haff fallen; an den Ufern tauchen Flachstellen auf."
+  },
+  {
+   "id": "D1",
+   "warunek": "goplanica wzrosła o >= 20 cm względem odczytu sprzed ok. 48 h",
+   "pl": "Jezioro Goplanica przybrało {zmiana} cm w dwie doby. Dawny Geizhalssee, czyli „Sknera”, zatrzymuje wodę z Lasu Rakowskiego. W 1818 r., w 1905 r. i w latach 80. jego grobla jednak puściła.",
+   "de": "Der Goplanica-See ist in zwei Tagen um {zmiana} cm gestiegen. Der alte Geizhalssee hält das Wasser aus dem Rakauer Wald zurück. 1818, 1905 und in den 1980er-Jahren gab sein Damm allerdings nach."
+  },
+  {
+   "id": "E1",
+   "warunek": "babica wzrosła o >= 30 cm względem odczytu sprzed ok. 6 h",
+   "pl": "Po deszczu rośnie nie tylko Kumiela. Babica przy ul. Mazurskiej podniosła się o {zmiana} cm. To siostra Kumieli, urzędowo Zimniczka.",
+   "de": "Nach dem Regen steigt nicht nur die Hommel: Die Babica an der ul. Mazurska ist um {zmiana} cm gestiegen – die Schwester der Hommel, amtlich Zimniczka."
+  },
+  {
+   "id": "F1",
+   "warunek": "pogoda.temp <= -5",
+   "pl": "Mróz: Kumiela zamarza, a lód na rzece i przy czujnikach może zakłócać odczyty z wodowskazów. Liczby z tych dni warto traktować z ostrożnością.",
+   "de": "Frost: Die Hommel friert zu, und Eis auf dem Fluss und an den Sensoren kann die Pegelwerte verfälschen. Die Zahlen dieser Tage sind mit Vorsicht zu lesen."
+  },
+  {
+   "id": "F2",
+   "warunek": "jasz <= 8 i suma pogoda.historia_opad z ostatnich 7 dni < 1 mm",
+   "pl": "Kumiela płynie nisko: wodowskaz przy szpitalu pokazuje tylko {jasz} cm. W płytkim, kamienistym korycie widać teraz dno i głazy, które przy wysokiej wodzie są schowane.",
+   "de": "Die Hommel führt wenig Wasser: Der Pegel am Krankenhaus zeigt nur {jasz} cm. Im flachen, steinigen Bett sieht man jetzt Grund und Findlinge, die bei Hochwasser verborgen sind."
+  }
+ ]
+}
