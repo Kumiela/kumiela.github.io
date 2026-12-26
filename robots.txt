@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kumiela.pl/sitemap.xml
