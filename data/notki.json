@@ -1,5 +1,29 @@
 [
  {
+  "id": "2026-12-20-suchy-wodospad-dolinka",
+  "typ": "ciekawostka",
+  "opublikowano": "2026-12-20",
+  "zdjecie": "data/foto/wielki-przelew-dolinka.jpg",
+  "podpis": {
+   "pl": "fot. archiwum strony",
+   "de": "Foto: Archiv der Seite"
+  },
+  "pl": {
+   "tytul": "Po co w Dolince suchy wodospad?",
+   "tekst": "Kamienne stopnie w Dolince to Wielki Przelew. Około 1620 r. wbudowano go w groblę, która oddzielała Dolny Staw – jeden ze stawów młyńskich na Kumieli – od wąwozu dzisiejszego parku. Tędy nadmiar wody ze stawu spływał do wąwozu. Stawu dawno nie ma, a przelew stoi do dziś, zwykle suchy. Z górnej alejki parku go nie widać – trzeba zejść na niższą i wejść w zarośla, uważając na sadzawkę u jego stóp."
+  },
+  "de": {
+   "tytul": "Wozu ein trockener Wasserfall in der Dolinka?",
+   "tekst": "Die Steinstufen im Dolinka-Park sind der Große Überlauf (Wielki Przelew). Um 1620 wurde er in den Damm eingebaut, der den Unteren Teich – einen der Mühlenteiche an der Hommel – von der Schlucht des heutigen Parks trennte. Hier floss überschüssiges Wasser aus dem Teich in die Schlucht. Den Teich gibt es längst nicht mehr, der Überlauf steht bis heute und liegt meist trocken. Vom oberen Parkweg aus ist er nicht zu sehen – man muss zum unteren Weg hinabsteigen und ins Gebüsch gehen; Vorsicht vor dem Tümpel an seinem Fuß."
+  },
+  "zrodla": [
+   {
+    "nazwa": "Muzeum Archeologiczno-Historyczne w Elblągu, blog edukacyjny – „Wielki przelew” (2021)",
+    "url": "https://edukacja.muzeum.elblag.pl/wielki-przelew/"
+   }
+  ]
+ },
+ {
   "id": "2026-11-28-jaz-koscuszki-wrzesien",
   "typ": "zdjecie",
   "opublikowano": "2026-11-28",
