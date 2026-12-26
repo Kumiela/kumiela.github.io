@@ -1340,7 +1340,7 @@ box.querySelectorAll('.pt').forEach(function(g){g.addEventListener('mouseenter',
 </div></section>
 
 <footer><div class="wrap"><span class="pl">Kumiela · Hommel · Dzikuska — strona krajoznawczo-historyczna z działem literackim. Dział „Kumiela wyobrażona” zawiera fikcję.</span><span class="de">Kumiela · Hommel · Dzikuska — Heimat- und Geschichtsseite mit literarischem Teil. Der Teil „Erdachte Hommel“ ist Fiktion.</span>
-<p class="prawa" style="margin-top:.9em;font-size:.82rem;opacity:.8"><span class="pl">Teksty i zdjęcia z archiwum strony można cytować i udostępniać z podaniem źródła (kumiela.pl). Publikacja w całości, przeróbki i użycie komercyjne wymagają zgody redakcji: kumiela@proton.me. Reprodukcje archiwalne (mapy, rysunki, pocztówki) mają przy sobie opis źródła i statusu; ich użycie zależy od tego statusu. Dział „Kumiela wyobrażona” (fikcja) nie jest do kopiowania.</span><span class="de">Texte und Fotos aus dem Archiv der Seite dürfen mit Quellenangabe (kumiela.pl) zitiert und geteilt werden. Vollständige Veröffentlichung, Bearbeitung und kommerzielle Nutzung bedürfen der Zustimmung der Redaktion: kumiela@proton.me. Archivalische Reproduktionen (Karten, Zeichnungen, Postkarten) tragen eine Angabe zu Quelle und Status; ihre Nutzung richtet sich nach diesem Status. Der Teil „Erdachte Hommel“ (Fiktion) darf nicht kopiert werden.</span></p></div></footer>
+<p class="prawa" style="margin-top:.9em;font-size:.82rem;opacity:.8"><span class="pl">Teksty i zdjęcia z archiwum strony można cytować i udostępniać z podaniem źródła (kumiela.pl). Publikacja w całości, przeróbki i użycie komercyjne wymagają zgody redakcji: kumiela@proton.me. Reprodukcje archiwalne (mapy, rysunki, pocztówki) mają przy sobie opis źródła i statusu; ich użycie zależy od tego statusu. Dział „Kumiela wyobrażona” (fikcja) nie jest do kopiowania.</span><span class="de">Texte und Fotos aus dem Archiv der Seite dürfen mit Quellenangabe (kumiela.pl) zitiert und geteilt werden. Vollständige Veröffentlichung, Bearbeitung und kommerzielle Nutzung bedürfen der Zustimmung der Redaktion: kumiela@proton.me. Archivalische Reproduktionen (Karten, Zeichnungen, Postkarten) tragen eine Angabe zu Quelle und Status; ihre Nutzung richtet sich nach diesem Status. Der Teil „Erdachte Hommel“ (Fiktion) darf nicht kopiert werden.</span></p><p class="prawa" style="margin-top:.6em;font-size:.82rem;opacity:.8"><span class="pl">Odwiedziny są liczone anonimowo (GoatCounter, bez ciasteczek i bez profilowania). Zapisywane są odwiedzana podstrona, źródło wejścia, rodzaj przeglądarki i kraj; adres IP nie jest zapisywany.</span><span class="de">Die Besuche werden anonym gezählt (GoatCounter, ohne Cookies und ohne Profilbildung). Gespeichert werden die aufgerufene Seite, die Herkunft des Zugriffs, der Browsertyp und das Land; die IP-Adresse wird nicht gespeichert.</span></p></div></footer>
 
 
 <script>
@@ -1788,6 +1788,10 @@ document.querySelectorAll('nav a[href^="#"]').forEach(a=>a.addEventListener('cli
 kRoute();
 function kNav(){const n=document.querySelector('nav');if(n)document.documentElement.style.setProperty('--nh',n.offsetHeight+'px');}
 kNav();addEventListener('resize',kNav);
+</script>
+<script data-goatcounter="https://kumiela.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+window.addEventListener('hashchange',function(){try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:location.pathname+location.hash});}}catch(e){}});
 </script>
 </body>
 </html>
