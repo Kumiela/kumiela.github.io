@@ -1415,8 +1415,10 @@ function renderFeed(){
     const cls=['nt',i===0?'first':'',n.typ==='zdjecie'?'foto':'',n.typ==='ciekawostka'?'fakt':''].join(' ');
     const img=n.zdjecie?`<img src="${esc(n.zdjecie)}" alt="${esc(t.tytul)}" loading="lazy">`:'';
     const src=(n.zrodla||[]).map(s=>s.url?`<a href="${esc(s.url)}">${esc(s.nazwa)}</a>`:esc(s.nazwa)).join(' · ');
-    const lbl=LANG==='de'?(n.typ==='zdjecie'?'Foto':'Quelle'):(n.typ==='zdjecie'?'Fot.':'Źródło');
-    return `<article class="${cls}"><div class="side">${sideFor(n)}</div><div class="body">${img}<h3>${esc(t.tytul)}</h3><p>${esc(t.tekst)}</p>${src?`<div class="meta">${lbl}: ${src}</div>`:''}</div></article>`;
+    const lbl=LANG==='de'?'Quelle':'Źródło';
+    const cap=n.podpis?esc(n.podpis[LANG]||n.podpis.pl):'';
+    const meta=[cap,src?`${lbl}: ${src}`:''].filter(Boolean).join(' · ');
+    return `<article class="${cls}"><div class="side">${sideFor(n)}</div><div class="body">${img}<h3>${esc(t.tytul)}</h3><p>${esc(t.tekst)}</p>${meta?`<div class="meta">${meta}</div>`:''}</div></article>`;
   }).join('');
   document.getElementById('more').hidden=NOTES.length<=SHOWN;
 }

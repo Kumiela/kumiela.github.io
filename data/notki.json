@@ -1,5 +1,28 @@
 [
  {
+  "id": "2017-12-26-jaz-koscuszki-boze-narodzenie",
+  "typ": "zdjecie",
+  "opublikowano": "2026-12-27",
+  "zdjecie": "data/foto/jaz-koscuszki-2017-12-26-z-gory.jpg",
+  "podpis": {
+   "pl": "fot. archiwum strony, 26.12.2017",
+   "de": "Foto: Archiv der Seite, 26.12.2017"
+  },
+  "pl": {
+   "tytul": "Dziewięć lat temu: jaz przy Kościuszki w drugi dzień świąt",
+   "tekst": "Zdjęcie z 26 grudnia 2017 r., zrobione z góry, z pomostu przy jazie na ul. Kościuszki. Przy dużym przepływie woda spada pieniącym się strumieniem na betonowy fartuch, a niżej rozlewa się wokół piaszczystych ławic, kamiennych kęp i porośniętej trawą wyspy. Wody Polskie nazywają ten obiekt Jazomostem (km 5+260, budowa zakończona w 1994 r.). Jaka była wtedy dokładnie wysokość wody, nie wiemy, bo z tamtego dnia nie mamy odczytów z wodowskazów."
+  },
+  "de": {
+   "tytul": "Vor neun Jahren: das Wehr an der ul. Kościuszki am zweiten Weihnachtstag",
+   "tekst": "Das Foto vom 26. Dezember 2017 entstand von oben, von einem Steg am Wehr an der ul. Kościuszki. Bei großem Abfluss stürzt das Wasser schäumend auf die Betonsohle und breitet sich weiter unten um Sandbänke, Steinhaufen und eine grasbewachsene Insel aus. Wody Polskie nennt das Bauwerk „Jazomost“ (km 5+260, Bauende 1994). Wie hoch das Wasser an diesem Tag genau stand, wissen wir nicht, denn aus jener Zeit liegen uns keine Pegelwerte vor."
+  },
+  "zrodla": [
+   {
+    "nazwa": "Wody Polskie, ZZ Elbląg – odpowiedź na wniosek o informację publiczną (grudzień 2026)"
+   }
+  ]
+ },
+ {
   "id": "2026-12-20-suchy-wodospad-dolinka",
   "typ": "ciekawostka",
   "opublikowano": "2026-12-20",
